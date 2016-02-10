@@ -1,5 +1,4 @@
-Welcome to the LobbyUtilities wiki!
-
+[[Return to Home|Home]]
 ## Disponible Sounds:
 * ambient.cave.cave
 * ambient.weather.rain

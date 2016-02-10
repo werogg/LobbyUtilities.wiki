@@ -4,7 +4,6 @@ Welcome to the LobbyUtilities wiki!
 * ambient.cave.cave
 * ambient.weather.rain
 * ambient.weather.thunder
-
 * game.player.hurt.fall.big
 * game.neutral.hurt.fall.big
 * game.hostile.hurt.fall.big
@@ -17,21 +16,18 @@ Welcome to the LobbyUtilities wiki!
 * game.player.die
 * game.neutral.die
 * game.hostile.die
-
 * dig.cloth
 * dig.glass
-* * game.potion.smash
+* game.potion.smash
 * dig.grass
 * dig.gravel
 * dig.sand
 * dig.snow
 * dig.stone
 * dig.wood
-
 * fire.fire
 * fire.ignite
 * item.fireCharge.use
-
 * fireworks.blast
 * fireworks.blast_far
 * fireworks.largeBlast
@@ -39,21 +35,17 @@ Welcome to the LobbyUtilities wiki!
 * fireworks.launch
 * fireworks.twinkle
 * fireworks.twinkle_far
-
 * game.player.swim.splash
-* * game.neutral.swim.splash
-* * game.hostile.swim.splash
+* game.neutral.swim.splash
+* game.hostile.swim.splash
 * game.player.swim
-* * game.neutral.swim
-* * game.hostile.swim
-
+* game.neutral.swim
+* game.hostile.swim
 * liquid.lava
 * liquid.lavapop
 * liquid.water
-
 * minecart.base
 * minecart.inside
-
 * note.bass
 * note.bassattack
 * note.bd
@@ -61,11 +53,9 @@ Welcome to the LobbyUtilities wiki!
 * note.hat
 * note.pling
 * note.snare
-
 * portal.portal
 * portal.travel
 * portal.trigger
-
 * random.anvil_break
 * random.anvil_land
 * random.anvil_use
@@ -78,7 +68,7 @@ Welcome to the LobbyUtilities wiki!
 * gui.button.press
 * random.click
 * random.door_open
-* * random.door_close
+* random.door_close
 * random.drink
 * random.eat
 * random.explode
@@ -91,7 +81,6 @@ Welcome to the LobbyUtilities wiki!
 * random.splash
 * random.successful_hit
 * random.wood_click
-
 * step.cloth
 * step.grass
 * step.gravel
@@ -100,59 +89,49 @@ Welcome to the LobbyUtilities wiki!
 * step.snow
 * step.stone
 * step.wood
-
 * tile.piston.in
 * tile.piston.out
 
-Mobs
+# Mobs
 
 * mob.bat.death
 * mob.bat.hurt
 * mob.bat.idle
 * mob.bat.loop
 * mob.bat.takeoff
-
 * mob.blaze.breathe
 * mob.blaze.death
 * mob.blaze.hit
-
 * mob.cat.hiss
 * mob.cat.hitt
 * mob.cat.meow
 * mob.cat.purr
 * mob.cat.purreow
-
 * mob.chicken.hurt
 * mob.chicken.plop
 * mob.chicken.say
 * mob.chicken.step
-
 * mob.cow.hurt
 * mob.cow.say
 * mob.cow.step
-
 * mob.creeper.death
 * mob.creeper.say
-
 * mob.enderdragon.end
 * mob.enderdragon.growl
 * mob.enderdragon.hit
 * mob.enderdragon.wings
-
 * mob.endermen.death
 * mob.endermen.hit
 * mob.endermen.idle
 * mob.endermen.portal
 * mob.endermen.scream
 * mob.endermen.stare
-
 * mob.ghast.affectionate_scream
 * mob.ghast.charge
 * mob.ghast.death
 * mob.ghast.fireball
 * mob.ghast.moan
 * mob.ghast.scream
-
 * mob.guardian.hit
 * mob.guardian.idle
 * mob.guardian.death
@@ -165,7 +144,6 @@ Mobs
 * mob.guardian.curse
 * mob.guardian.attack
 * mob.guardian.flop
-
 * mob.horse.angry
 * mob.horse.armor
 * mob.horse.breathe
@@ -188,60 +166,48 @@ Mobs
 * mob.horse.zombie.death
 * mob.horse.zombie.hit
 * mob.horse.zombie.idle
-
 * mob.irongolem.death
 * mob.irongolem.hit
 * mob.irongolem.throw
 * mob.irongolem.walk
-
 * mob.magmacube.big
 * mob.magmacube.jump
 * mob.magmacube.small
-
 * mob.pig.death
 * mob.pig.say
 * mob.pig.step
-
 * mob.rabbit.hurt
 * mob.rabbit.idle
 * mob.rabbit.hop
 * mob.rabbit.death
-
 * mob.sheep.say
 * mob.sheep.shear
 * mob.sheep.step
-
 * mob.silverfish.hit
 * mob.silverfish.kill
 * mob.silverfish.say
 * mob.silverfish.step
-
 * mob.skeleton.death
 * mob.skeleton.hurt
 * mob.skeleton.say
 * mob.skeleton.step
-
 * mob.slime.attack
 * mob.slime.big
 * mob.slime.small
-
 * mob.spider.death
 * mob.spider.say
 * mob.spider.step
-
 * mob.villager.death
 * mob.villager.haggle
 * mob.villager.hit
 * mob.villager.idle
 * mob.villager.no
 * mob.villager.yes
-
 * mob.wither.death
 * mob.wither.hurt
 * mob.wither.idle
 * mob.wither.shoot
 * mob.wither.spawn
-
 * mob.wolf.bark
 * mob.wolf.death
 * mob.wolf.growl
@@ -251,7 +217,6 @@ Mobs
 * mob.wolf.shake
 * mob.wolf.step
 * mob.wolf.whine
-
 * mob.zombie.death
 * mob.zombie.hurt
 * mob.zombie.infect
@@ -262,13 +227,12 @@ Mobs
 * mob.zombie.unfect
 * mob.zombie.wood
 * mob.zombie.woodbreak
-
 * mob.zombiepig.zpig
 * mob.zombiepig.zpigangry
 * mob.zombiepig.zpigdeath
 * mob.zombiepig.zpighurt
 
-* --------------------------------------------------Music
+# Music
 
 * records.11
 * records.13
@@ -282,7 +246,6 @@ Mobs
 * records.strad
 * records.wait
 * records.ward
-
 * music.menu
 * music.game
 * music.game.creative

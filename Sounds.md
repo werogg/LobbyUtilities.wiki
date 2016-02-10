@@ -92,7 +92,7 @@ Welcome to the LobbyUtilities wiki!
 * tile.piston.in
 * tile.piston.out
 
-# Mobs
+### Mobs
 
 * mob.bat.death
 * mob.bat.hurt
@@ -232,7 +232,7 @@ Welcome to the LobbyUtilities wiki!
 * mob.zombiepig.zpigdeath
 * mob.zombiepig.zpighurt
 
-# Music
+### Music
 
 * records.11
 * records.13
